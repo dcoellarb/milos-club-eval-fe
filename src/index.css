@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --color-accent: oklch(0.55 0.22 290);
+  --color-accent-hover: oklch(0.48 0.22 290);
+}
